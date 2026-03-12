@@ -3,6 +3,7 @@ import react from "@vitejs/plugin-react";
 import path from "path";
 
 export default defineConfig({
+  base: "/test-project/", // for deploy on github-pages
   plugins: [react()],
   resolve: {
     alias: {
